@@ -1,0 +1,56 @@
+[
+  {
+    "id": "fe85f770-1928-45c4-8e16-f77a7ec18a17",
+    "fullName": "Paracetamol 500mg",
+    "notes": "Pain reliever / fever reducer",
+    "expiryDate": "2028-08-16",
+    "quantity": 120,
+    "price": 3.49,
+    "brand": "Panadol"
+  },
+  {
+    "id": "69a49c82-d070-4da6-8496-e3d9fc40a52b",
+    "fullName": "Amoxicillin 250mg",
+    "notes": "Antibiotic",
+    "expiryDate": "2026-08-31",
+    "quantity": 40,
+    "price": 8.75,
+    "brand": "Amoxil"
+  },
+  {
+    "id": "0b72b54f-6e50-4366-98f9-cd9c70ec039d",
+    "fullName": "Cetirizine 10mg",
+    "notes": "Antihistamine",
+    "expiryDate": "2027-02-16",
+    "quantity": 6,
+    "price": 5.20,
+    "brand": "Zyrtec"
+  },
+  {
+    "id": "f2848276-5693-4929-a343-39dda746b881",
+    "fullName": "Ibuprofen 200mg",
+    "notes": "Anti-inflammatory",
+    "expiryDate": "2026-08-26",
+    "quantity": 7,
+    "price": 4.10,
+    "brand": "Advil"
+  },
+  {
+    "id": "6a1faef4-f3b6-414d-997d-00c19984f6ed",
+    "fullName": "Metformin 500mg",
+    "notes": "Diabetes management",
+    "expiryDate": "2027-08-16",
+    "quantity": 75,
+    "price": 6.60,
+    "brand": "Glucophage"
+  },
+  {
+    "id": "b5493d86-5a50-4dd8-be33-1e5670e3db87",
+    "fullName": "Omeprazole 20mg",
+    "notes": "Acid reflux",
+    "expiryDate": "2027-08-16",
+    "quantity": 0,
+    "price": 7.90,
+    "brand": "Prilosec"
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "id": "bf7299b7-a5ca-4272-8de0-64fa8f2f5533",
+    "medicineId": "b5493d86-5a50-4dd8-be33-1e5670e3db87",
+    "medicineName": "Omeprazole 20mg",
+    "quantitySold": 1,
+    "unitPrice": 7.90,
+    "total": 7.90,
+    "soldAtUtc": "2026-08-16T10:42:51.0597537Z"
+  },
+  {
+    "id": "a2dcb4a9-4803-483f-bfbd-e41bb3f8ea9b",
+    "medicineId": "b5493d86-5a50-4dd8-be33-1e5670e3db87",
+    "medicineName": "Omeprazole 20mg",
+    "quantitySold": 1,
+    "unitPrice": 7.90,
+    "total": 7.90,
+    "soldAtUtc": "2026-08-16T10:42:52.340279Z"
+  },
+  {
+    "id": "cfc74fa2-de81-4e59-a88e-fe2b916c793d",
+    "medicineId": "b5493d86-5a50-4dd8-be33-1e5670e3db87",
+    "medicineName": "Omeprazole 20mg",
+    "quantitySold": 1,
+    "unitPrice": 7.90,
+    "total": 7.90,
+    "soldAtUtc": "2026-08-16T10:42:53.1382352Z"
+  },
+  {
+    "id": "61cbb4dd-ecf5-4213-bfc7-23879bfaae82",
+    "medicineId": "f2848276-5693-4929-a343-39dda746b881",
+    "medicineName": "Ibuprofen 200mg",
+    "quantitySold": 1,
+    "unitPrice": 4.10,
+    "total": 4.10,
+    "soldAtUtc": "2026-08-16T10:43:06.7566096Z"
+  }
+]
